@@ -1,0 +1,24 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<conio.h>
+void main()
+{
+long int account_number;
+char name [20];
+char branch[20];
+char account_type[10];
+FILE*fptr;
+clrscr();
+if((fptr=fopen("C:\\sample.txt","r"))==NULL)
+{
+printf("Error opening file");
+exit(1);
+}
+fscanf(fptr,"%ld \t,%s \t,%s \t,%s \t",&account_number,name,branch,account_type);
+printf("Account number:%ld\n",account_number);
+printf("Name of the Account holder:%s\n",name);
+printf("Branch Name:%s\n",branch);
+printf("Account Type:%s\n",account_type);
+fclose(fptr);
+getch();
+}
