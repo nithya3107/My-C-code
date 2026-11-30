@@ -1,0 +1,25 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+long int account_number;
+char name [20];
+char branch[20];
+char account_type[10];
+FILE*fptr;
+clrscr();
+fptr=fopen("C:\\sample.txt","w");
+{
+printf("Enter the account number:");
+scanf("%ld",&account_number);
+printf("Enter the name of the account holder:");
+scanf("%s",name);
+printf("Enter the Branch name:");
+scanf("%s",branch);
+printf("Enter the Account type:");
+scanf("%s",account_type);
+fprintf(fptr,"%ld \t,%s \t,%s \t,%s \t",account_number,name,branch,account_type);
+fclose(fptr);
+getch();
+}
+}
