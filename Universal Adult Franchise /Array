@@ -25,3 +25,4 @@ int main()
         printf("\nYear of the student: %d",year[i]);
 
     }
+}
