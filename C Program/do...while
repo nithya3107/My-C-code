@@ -1,0 +1,26 @@
+#include <stdio.h>
+#include <string.h>
+
+int main()
+
+{
+    char choice[4];
+    int n1,n2,total;
+    
+    do
+    {
+        printf("Enter the number for n1,n2:");
+        scanf("%d%d",&n1,&n2);
+        
+        total=n1+n2;
+        printf("\nTotal of the given number:%d",total);
+        
+        printf("\nYou want to continue:");
+        scanf("%s",choice);
+    }
+    while(strcmp(choice,"yes")==0);
+    
+    printf("The program ended.");
+    return 0;
+
+}
