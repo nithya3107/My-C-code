@@ -1,4 +1,4 @@
-# Using simple-IF — Code + Flowchar
+# Using simple-IF — Flowchart
 
 
 
